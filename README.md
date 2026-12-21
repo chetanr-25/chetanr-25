@@ -1,4 +1,4 @@
-### CHETAN METRO
+### CHETAN 
 <sub>A developer's journey through code, design and ideas.</sub>
 
 <br />
