@@ -3,7 +3,9 @@
 
 <br />
 
-<img alt="Chetan Metro — Madrid Metro inspired developer schematic map" src="./assets/chetan-metro.svg" width="100%" />
+<picture>
+  <img alt="Chetan Metro — Madrid Metro inspired developer schematic map" src="./assets/chetan-metro-animated.svg" width="100%" />
+</picture>
 
 <br />
 
@@ -17,7 +19,7 @@ I'm Chetan Ramrakhya, a B.Tech CSE student interested in building useful softwar
 
 ## Selected projects
 
-**L1 · Red Line — Destinations**
+<img alt="L1 Red Line destinations: AI-Annotator, HealthGuard AI, FASAL" src="./assets/l1-destinations.svg" width="460" />
 
 ### AI-Annotator
 A Python pipeline that converts teacher narration and static question slides into speech-synchronized handwritten annotation videos, paired with a Streamlit UI for inspecting transcripts and exporting 1080p MP4s.  
