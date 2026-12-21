@@ -1,45 +1,62 @@
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/metro-dark-mobile.svg" />
-  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/metro-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metro-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metro-light.svg" />
-  <img alt="Metro map of Chetan Ramrakhya's TypeScript and Python work" src="./assets/metro-light.svg" width="100%" />
-</picture>
+### CHETAN METRO
+<sub>A developer's journey through code, design and ideas.</sub>
 
-Hi, I'm Chetan, a B.Tech CSE student. I enjoy building clean, user-focused projects, mostly for the web, and I'm learning Python and machine learning.
+<br />
 
-## AI-annotator
+<img alt="Chetan Metro — Madrid Metro inspired developer schematic map" src="./assets/chetan-metro.svg" width="100%" />
 
-Turning a static math question slide and teacher audio into an annotated lesson video normally takes manual editing. I built a five-stage Python pipeline that transcribes narration with Faster-Whisper, detects slide text and free writing zones with EasyOCR, plans speech-synced annotations with Gemini, and renders vector-style strokes onto a 1080p MP4 via PyCairo and FFmpeg. I also added a Streamlit interface for uploading slides and audio, inspecting transcripts, editing annotation JSON, and downloading the finished video.
+<br />
 
-Python, Faster-Whisper, EasyOCR, Google Gemini API, OpenCV, PyCairo, FFmpeg, Streamlit, Docker.
-
-[Code](https://github.com/chetanr-25/AI-annotator)
-
-## HealthGuard AI
-
-Expectant parents often have to track vitals, medications, prenatal appointments, and emergency information across separate apps and notes. I built a Next.js web workspace backed by Supabase and Clerk where users can log six vital signs, manage medication schedules and adherence, track appointments, and keep emergency checklists in one place. I also integrated Google Gemini for pregnancy education Q&A, smart medication suggestions, and a risk assessment breakdown.
-
-Next.js, TypeScript, React, Tailwind CSS, Supabase, Clerk, Google Gemini API, Vercel.
-
-[Code](https://github.com/chetanr-25/HealthGuard-main) · [Live demo](https://health-guard-main.vercel.app)
-
-## FASAL
-
-Planning crops and estimating fertilizer or pesticide schedules requires weighing local weather, soil conditions, and past harvests together. I built a mobile-first, bilingual Hindi and English web prototype where users enter a pincode, farm area, and recent crops to view crop suggestions with investment and return breakdowns. It uses mock weather, soil, and crop datasets alongside a farming Q&A chat panel.
-
-React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Supabase.
-
-[Code](https://github.com/chetanr-25/fasal-samarthya)
-
-## Open source
-
-I had a small pull request merged in [microsoft/vscode#288651](https://github.com/microsoft/vscode/pull/288651), removing a redundant helper in `src/vs/base/browser/domStylesheets.ts` so dynamic stylesheet rule access returns a consistent type.
-
-## Right now
-
-HealthGuard AI is open to Winter of Code Social contributors — browse open tasks on the [HealthGuard-main issues page](https://github.com/chetanr-25/HealthGuard-main/issues).
+Hey, I'm Chetan. I enjoy building things, experimenting with ideas and figuring out how technology can solve real problems.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/chetan-r25/) · [Email](mailto:ramrakhyachetan04@gmail.com)
+## About me
+
+I'm Chetan Ramrakhya, a B.Tech CSE student interested in building useful software products across web development, UI/UX, and AI-powered applications. I like taking an idea from a rough sketch to a working tool, and right now I'm spending time learning Java, Spring Boot, and backend development.
+
+## Selected projects
+
+**L1 · Red Line — Destinations**
+
+### AI-Annotator
+A Python pipeline that converts teacher narration and static question slides into speech-synchronized handwritten annotation videos, paired with a Streamlit UI for inspecting transcripts and exporting 1080p MP4s.  
+`Python` · `Faster-Whisper` · `EasyOCR` · `Gemini` · `PyCairo` · `FFmpeg` · `Streamlit`  
+[Repository](https://github.com/chetanr-25/AI-annotator)
+
+### HealthGuard AI
+A maternal health workspace for tracking vitals, medication schedules, prenatal appointments, and emergency checklists, with Gemini-assisted pregnancy education and risk assessment views.  
+`Next.js` · `TypeScript` · `Supabase` · `Clerk` · `Gemini`  
+[Repository](https://github.com/chetanr-25/HealthGuard-main) · [Live demo](https://health-guard-main.vercel.app)
+
+### FASAL
+A bilingual Hindi and English agricultural recommendation prototype that helps farmers enter a pincode and farm profile to explore crop suggestions, investment breakdowns, and expected returns.  
+`React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Supabase`  
+[Repository](https://github.com/chetanr-25/fasal-samarthya)
+
+## Open-source contribution
+
+**L4 · Yellow Line — Open Source**
+
+I contributed a merged pull request to Microsoft VS Code ([`microsoft/vscode#288651`](https://github.com/microsoft/vscode/pull/288651)), removing a redundant helper in `src/vs/base/browser/domStylesheets.ts` so dynamic stylesheet rule access uses optional chaining with a consistent `CSSRuleList` return type.
+
+## Currently exploring
+
+- **Java & Spring Boot** — learning backend architecture and server-side fundamentals.
+- **HealthGuard AI** — maintaining the repository for Winter of Code Social contributors on the [issues page](https://github.com/chetanr-25/HealthGuard-main/issues).
+
+## Tech stack
+
+| Line | Status | Technologies |
+| :--- | :--- | :--- |
+| **L2 · Development** | Active | Python, TypeScript, JavaScript, HTML & CSS, React, Next.js, Supabase |
+| **L3 · Design** | Active | Figma, UI/UX, Product Thinking, Tailwind CSS |
+| **L4 · Exploration** | Learning | Java, Spring Boot, Backend Development, Artificial Intelligence |
+
+## GitHub activity
+
+<img alt="Chetan Ramrakhya's GitHub contribution activity over the last year" src="./assets/activity-dark.svg" width="100%" />
+
+---
+
+<sub>**Connect** · [LinkedIn](https://www.linkedin.com/in/chetan-r25/) · [Email](mailto:ramrakhyachetan04@gmail.com)</sub>
