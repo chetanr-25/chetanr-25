@@ -74,7 +74,7 @@ HealthGuard AI is also open to Winter of Code Social contributors — browse ope
 
 ---
 
-## GitHub activity
+<!-- ## GitHub activity
 
 <a href="https://github.com/chetanr-25">
   <img alt="Chetan Ramrakhya's GitHub contribution activity over the last year" src="./assets/activity-dark.svg" width="100%" />
@@ -84,13 +84,13 @@ HealthGuard AI is also open to Winter of Code Social contributors — browse ope
 
 [View full activity on GitHub](https://github.com/chetanr-25)
 
----
+--- -->
 
 ## Connect
 
 <p>
   <a href="https://www.linkedin.com/in/chetan-r25/"><img alt="LinkedIn" src="./assets/connect-linkedin.svg" width="124" height="36" /></a>&nbsp;&nbsp;
-  <a href="mailto:ramrakhyachetan04@gmail.com"><img alt="Email" src="./assets/connect-email.svg" width="112" height="36" /></a>
+  <a href="mailto:chetan.ramrakhya.25@gmail.com"><img alt="Email" src="./assets/connect-email.svg" width="112" height="36" /></a>
 </p>
 
 <sub>Thanks for exploring my little corner of GitHub.</sub>
