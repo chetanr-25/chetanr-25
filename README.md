@@ -9,56 +9,88 @@
 
 <br />
 
-Hey, I'm Chetan. I enjoy building things, experimenting with ideas and figuring out how technology can solve real problems.
-
----
-
 ## About me
 
-I'm Chetan Ramrakhya, a B.Tech CSE student interested in building useful software products across web development, UI/UX, and AI-powered applications. I like taking an idea from a rough sketch to a working tool, and right now I'm spending time learning Java, Spring Boot, and backend development.
+I'm Chetan Ramrakhya, a B.Tech CSE student who enjoys building practical software products across web development, UI/UX, and AI-powered applications. I like turning ideas into working tools and I'm currently exploring Java, Spring Boot, and backend development.
+
+---
 
 ## Selected projects
 
 <img alt="L1 Red Line destinations: AI-Annotator, HealthGuard AI, FASAL" src="./assets/l1-destinations.svg" width="460" />
 
-### AI-Annotator
-A Python pipeline that converts teacher narration and static question slides into speech-synchronized handwritten annotation videos, paired with a Streamlit UI for inspecting transcripts and exporting 1080p MP4s.  
+### 01 · AI-Annotator `FEATURED · PYTHON / AI PIPELINE`
+
+A five-stage Python pipeline that turns teacher narration and static question slides into speech-synchronized handwritten annotation videos, complete with a Streamlit interface for inspecting transcripts and exporting 1080p MP4s.
+
 `Python` · `Faster-Whisper` · `EasyOCR` · `Gemini` · `PyCairo` · `FFmpeg` · `Streamlit`  
 [Repository](https://github.com/chetanr-25/AI-annotator)
 
-### HealthGuard AI
-A maternal health workspace for tracking vitals, medication schedules, prenatal appointments, and emergency checklists, with Gemini-assisted pregnancy education and risk assessment views.  
+<br />
+
+### 02 · HealthGuard AI `MATERNAL HEALTH WORKSPACE`
+
+A Next.js workspace for expectant parents to log six vital signs, manage medication schedules, track prenatal appointments, and keep emergency checklists, paired with Gemini-assisted pregnancy education and risk assessment views.
+
 `Next.js` · `TypeScript` · `Supabase` · `Clerk` · `Gemini`  
 [Repository](https://github.com/chetanr-25/HealthGuard-main) · [Live demo](https://health-guard-main.vercel.app)
 
-### FASAL
-A bilingual Hindi and English agricultural recommendation prototype that helps farmers enter a pincode and farm profile to explore crop suggestions, investment breakdowns, and expected returns.  
+<br />
+
+### 03 · FASAL `AGRICULTURAL PROTOTYPE`
+
+A bilingual Hindi and English web prototype where farmers enter a pincode and farm profile to explore crop suggestions, investment breakdowns, and expected returns using mock weather, soil, and crop datasets.
+
 `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Supabase`  
 [Repository](https://github.com/chetanr-25/fasal-samarthya)
 
-## Open-source contribution
+---
 
-**L4 · Yellow Line — Open Source**
+## Open source
 
-I contributed a merged pull request to Microsoft VS Code ([`microsoft/vscode#288651`](https://github.com/microsoft/vscode/pull/288651)), removing a redundant helper in `src/vs/base/browser/domStylesheets.ts` so dynamic stylesheet rule access uses optional chaining with a consistent `CSSRuleList` return type.
+<a href="https://github.com/microsoft/vscode/pull/288651">
+  <img alt="Open Source Milestone: Microsoft VS Code PR #288651 (Merged)" src="./assets/milestone-vscode.svg" width="100%" />
+</a>
 
-## Currently exploring
+<br />
 
-- **Java & Spring Boot** — learning backend architecture and server-side fundamentals.
-- **HealthGuard AI** — maintaining the repository for Winter of Code Social contributors on the [issues page](https://github.com/chetanr-25/HealthGuard-main/issues).
-
-## Tech stack
-
-| Line | Status | Technologies |
-| :--- | :--- | :--- |
-| **L2 · Development** | Active | Python, TypeScript, JavaScript, HTML & CSS, React, Next.js, Supabase |
-| **L3 · Design** | Active | Figma, UI/UX, Product Thinking, Tailwind CSS |
-| **L4 · Exploration** | Learning | Java, Spring Boot, Backend Development, Artificial Intelligence |
-
-## GitHub activity
-
-<img alt="Chetan Ramrakhya's GitHub contribution activity over the last year" src="./assets/activity-dark.svg" width="100%" />
+[View pull request `microsoft/vscode#288651`](https://github.com/microsoft/vscode/pull/288651)
 
 ---
 
-<sub>**Connect** · [LinkedIn](https://www.linkedin.com/in/chetan-r25/) · [Email](mailto:ramrakhyachetan04@gmail.com)</sub>
+## Currently exploring
+
+<img alt="Terminal summary: whoami Chetan Ramrakhya, learning Java and Spring Boot, building AI-powered software, interested in Open Source and UI/UX" src="./assets/terminal-exploring.svg" width="100%" />
+
+<br />
+
+HealthGuard AI is also open to Winter of Code Social contributors — browse open tasks on the [issues page](https://github.com/chetanr-25/HealthGuard-main/issues).
+
+---
+
+## Tech stack
+
+<img alt="Tech stack organized into Development, Design, and Currently Learning" src="./assets/tech-stack.svg" width="100%" />
+
+---
+
+## GitHub activity
+
+<a href="https://github.com/chetanr-25">
+  <img alt="Chetan Ramrakhya's GitHub contribution activity over the last year" src="./assets/activity-dark.svg" width="100%" />
+</a>
+
+<br />
+
+[View full activity on GitHub](https://github.com/chetanr-25)
+
+---
+
+## Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/chetan-r25/"><img alt="LinkedIn" src="./assets/connect-linkedin.svg" width="124" height="36" /></a>&nbsp;&nbsp;
+  <a href="mailto:ramrakhyachetan04@gmail.com"><img alt="Email" src="./assets/connect-email.svg" width="112" height="36" /></a>
+</p>
+
+<sub>Thanks for exploring my little corner of GitHub.</sub>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 236" width="680" height="236" role="img" aria-labelledby="term-title">
+  <title id="term-title">Currently Exploring — Terminal Summary</title>
+  <rect x="0.5" y="0.5" width="679" height="235" rx="8" fill="#15181C" stroke="#242830" stroke-width="1"/>
+  <path d="M 1 8.5 A 7.5 7.5 0 0 1 8.5 1 L 671.5 1 A 7.5 7.5 0 0 1 679 8.5 L 679 32 L 1 32 Z" fill="#101214"/>
+  <line x1="1" y1="32" x2="679" y2="32" stroke="#242830" stroke-width="1"/>
+  <circle cx="18" cy="16.5" r="4.5" fill="#242830"/>
+  <circle cx="34" cy="16.5" r="4.5" fill="#242830"/>
+  <circle cx="50" cy="16.5" r="4.5" fill="#242830"/>
+  <text x="340" y="20" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#92989C">chetan-metro — zsh</text>
+
+  <text x="22" y="60" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#42B98A" font-weight="700">$</tspan> <tspan fill="#92989C">whoami</tspan></text>
+  <text x="22" y="80" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="14.5" fill="#F2F2EF">Chetan Ramrakhya</text>
+
+  <text x="22" y="109" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#42B98A" font-weight="700">$</tspan> <tspan fill="#92989C">learning</tspan></text>
+  <text x="22" y="129" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="14.5" fill="#F2F2EF">Java, Spring Boot, Backend Development</text>
+
+  <text x="22" y="158" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#42B98A" font-weight="700">$</tspan> <tspan fill="#92989C">building</tspan></text>
+  <text x="22" y="178" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="14.5" fill="#F2F2EF">AI-powered software and practical projects</text>
+
+  <text x="22" y="207" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="13.5"><tspan fill="#42B98A" font-weight="700">$</tspan> <tspan fill="#92989C">interested_in</tspan></text>
+  <text x="22" y="225" font-family="ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Consolas, monospace" font-size="14.5" fill="#F2F2EF">Open Source, UI/UX, Product Development</text>
+</svg>
