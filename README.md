@@ -94,3 +94,5 @@ HealthGuard AI is also open to Winter of Code Social contributors — browse ope
 </p>
 
 <sub>Thanks for exploring my little corner of GitHub.</sub>
+
+[![Chetan Ramrakhya profile views](https://u8views.com/api/v1/github/profiles/229430496/views/day-week-month-total-count.svg)](https://u8views.com/github/chetanr-25)
